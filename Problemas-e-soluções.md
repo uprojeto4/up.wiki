@@ -4,4 +4,4 @@ Solução [aqui](https://stackoverflow.com/questions/44712605/android-overflow-m
 
 ### Erro ao adicionar bibliotecas
 
-Ao adicionar bibliotecas conferir versão dos compiladores no arquivo build.gradle (Module:app), todos tem que estar igual, geralmente "26.+"
+Ao adicionar bibliotecas conferir versão dos compiladores no arquivo build.gradle (Module:app), todos tem que estar igual 26.+
