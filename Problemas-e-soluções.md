@@ -9,5 +9,7 @@ Ao adicionar bibliotecas conferir versão dos compiladores no arquivo build.grad
 ### Remover pasta do remoto
 
 ``git rm -r --cached some-directory
+
 ``git commit -m 'Remove the now ignored directory "some-directory"'
+
 ``git push origin master
