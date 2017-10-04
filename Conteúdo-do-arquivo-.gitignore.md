@@ -1,4 +1,4 @@
-# Created by https://www.gitignore.io/api/android,intellij+iml,gradle
+`# Created by https://www.gitignore.io/api/android,intellij+iml,gradle
 
 ### Android ###
 # Built application files
@@ -113,4 +113,4 @@ gradle-app.setting
 .gradletasknamecache
 
 # # Work around https://youtrack.jetbrains.com/issue/IDEA-116898
-# gradle/wrapper/gradle-wrapper.properties
+# gradle/wrapper/gradle-wrapper.properties`
